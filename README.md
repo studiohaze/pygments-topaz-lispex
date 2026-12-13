@@ -26,7 +26,6 @@ The Topaz lexer covers line and block comments, Unicode names, double and triple
 
 ```sh
 python -m pip install .
-python -m unittest discover -s tests -v
 ```
 
 ## Links
