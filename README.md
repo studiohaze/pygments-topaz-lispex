@@ -2,6 +2,8 @@
 
 Pygments lexers for [Topaz](https://topaz.ooo/) and [Lispex](https://www.lispex.com/), from STUDIO HAZE. They use the standard Pygments token types, so existing styles work.
 
+The lexers highlight public Topaz 5.21 and Lispex 1.21 syntax without executing it. Highlighting does not validate code or establish Topaz 6.0 or Lispex 2.0 compatibility.
+
 ## Install
 
 ```sh
@@ -30,11 +32,11 @@ python -m pip install .
 
 ## Links
 
-- [Topaz documentation](https://topaz.ooo/en/docs)
+- [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs)
 - [Topaz source](https://github.com/studiohaze/topaz)
 - [Topaz lexical structure](https://topaz.ooo/v5.21/en/docs/language/lexical-layout)
 - [Topaz strings and templates](https://topaz.ooo/v5.21/en/docs/language/strings-templates)
-- [Lispex documentation](https://www.lispex.com/en/docs)
+- [Lispex 1.21 documentation](https://www.lispex.com/v1.21/en/docs)
 - [Lispex reader grammar](https://www.lispex.com/v1.21/en/docs/reference/reader-grammar)
 - [Lispex numbers](https://www.lispex.com/v1.21/en/docs/manual/numbers)
 
